@@ -31,7 +31,11 @@
 ## 사용한 오픈소스
 - Godot Engine (MIT), Godot 공식 예제 Truck Town (MIT) — godotengine/godot-demo-projects
 - GEVP — Godot Easy Vehicle Physics (MIT)
-- Car Concept — Eric Chadwick / Darmstadt Graphics Group GmbH, 2024, CC-BY 4.0 (KhronosGroup/glTF-Sample-Assets), 색만 바꿔 씀
+- 실제 차 모델 (Sketchfab, 모두 CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/ · 방향·크기 맞춤, 바퀴 떼어 냄, 일부 재질 손봄):
+  "Free Lamborghini Revuelto" by ALIEEEN · "2018 BMW M4 F82 GT4" by Ddiaz Design · "2008 | Mazda furai" by kevin (ケビン) (sohyalebret) ·
+  "Nissan Skyline R34 GT-R" by Lexyc16 · "2019 Honda Civic Type R (FK8)" by DisneyCars (supercarmodels) · "Kia Carnival 2011" by Doz3 ·
+  "LCT 3000 '95 - Low poly model", "Lightbody '90 MD Tow Truck - Low poly model" by Daniel Zhabotinsky.
+  차 이름·엠블럼 상표는 각 회사의 것입니다(친구끼리 하는 비영리 게임).
 - Kenney Car Kit, City Kit Commercial (CC0), Kenney Starter Kit Racing 소리 (MIT)
 - 인제 스피디움 지도: © OpenStreetMap 기여자 (ODbL). 고도: AWS Terrain Tiles (SRTM 등 공개 데이터)
 - 아스팔트·자갈·콘크리트 질감, 하늘 사진(HDRI), 전나무: Poly Haven (CC0)
