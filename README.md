@@ -39,5 +39,6 @@
   차 이름·엠블럼 상표는 각 회사의 것입니다(친구끼리 하는 비영리 게임).
 - Kenney Car Kit, City Kit Commercial (CC0), Kenney Starter Kit Racing 소리 (MIT)
 - 인제 스피디움 지도: © OpenStreetMap 기여자 (ODbL). 고도: AWS Terrain Tiles (SRTM 등 공개 데이터)
+- 강원 동해안 지도: © OpenStreetMap 기여자 (ODbL). 고도: Copernicus GLO-30 DEM © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA
 - 아스팔트·자갈·콘크리트 질감, 하늘 사진(HDRI), 전나무: Poly Haven (CC0)
 - 나무 모델: tree low-poly (Ricardo Sanchez, Sketchfab)
